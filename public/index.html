@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student CRUD Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Student Management System</h1>
+
+  <div class="form">
+    <input id="name" placeholder="Student Name">
+    <input id="email" placeholder="Email Address">
+    <input id="course" placeholder="Course">
+
+    <div class="buttons">
+      <button class="add" onclick="addStudent()">Add Student</button>
+      <button class="update" id="updateBtn" onclick="updateStudent()" disabled>
+        Update Student
+      </button>
+    </div>
+  </div>
+
+  <h3>Student Records</h3>
+  <ul id="list" class="card-list"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
